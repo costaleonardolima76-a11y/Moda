@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Estilo com Atitude</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+  }
+  header {
+    background-color: #282c34;
+    color: #f0a500;
+    padding: 2rem 1rem;
+    text-align: center;
+    letter-spacing: 0.1rem;
+  }
+  header h1 {
+    font-weight: 600;
+    font-size: 3rem;
+    margin: 0;
+  }
+  header p {
+    font-weight: 300;
+    font-size: 1.3rem;
+  }
+  nav {
+    display: flex;
+    justify-content: center;
+    background: #f0a500;
+    padding: 1rem 0;
+  }
+  nav a {
+    text-decoration: none;
+    color: #282c34;
+    margin: 0 2rem;
+    font-weight: 600;
+    position: relative;
+  }
+  nav a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -6px;
+    left: 0;
+    background-color: #282c34;
+    transition: width 0.3s;
+  }
+  nav a:hover::after {
+    width: 100%;
+  }
+  main {
+    max-width: 900px;
+    margin: 3rem auto;
+    background: #fff;
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  }
+  h2 {
+    color: #f0a500;
+    font-weight: 600;
+    margin-top: 0;
+  }
+  article {
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+    font-size: 1.1rem;
+  }
+  article img {
+    max-width: 100%;
+    border-radius: 0.8rem;
+    margin-top: 1rem;
+  }
+  footer {
+    background-color: #282c34;
+    text-align: center;
+    padding: 1rem;
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+  }
+  @media (max-width: 600px) {
+    nav {
+      flex-direction: column;
+    }
+    nav a {
+      margin: 0.5rem 0;
+    }
+    main {
+      padding: 1.5rem;
+      margin: 2rem 1rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Estilo com Atitude</h1>
+  <p>Descubra as tendências que inspiram o seu guarda-roupa</p>
+</header>
+
+<nav>
+  <a href="#">Início</a>
+  <a href="#">Tendências</a>
+  <a href="#">Looks do Dia</a>
+  <a href="#">Contato</a>
+</nav>
+
+<main>
+  <article>
+    <h2>Moda Sustentável: Um Caminho para o Futuro</h2>
+    <p>A moda sustentável é mais que uma tendência, é uma revolução consciente. Priorizar tecidos orgânicos, produção ética e peças duráveis muda o impacto ambiental e social da indústria. Aposte em marcas que valorizam o meio ambiente e entendem a responsabilidade da moda.</p>
+    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="Moda sustentável" />
+  </article>
+
+  <article>
+    <h2>Tecnologia e Estilo: A Nova Fronteira</h2>
+    <p>Com a presença crescente da tecnologia, o estilo se reinventa. Tecidos inteligentes, roupas com LEDs e moda digital estão ganhando espaço. Prepare-se para um guarda-roupa mais funcional e conectado, que une beleza e inovação.</p>
+    <img src="https://images.unsplash.com/photo-1503342452485-86093458eedc?auto=format&fit=crop&w=800&q=80" alt="Moda tecnológica" />
+  </article>
+</main>
+
+<footer>
+  &copy; 2025 Estilo com Atitude. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
